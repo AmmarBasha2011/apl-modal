@@ -1,20 +1,20 @@
 {
-  "name": "modal",
-  "package": "modal",
-  "version": "1.0.0",
-  "title": "مكتبة modal — مكتبة modal للغة APL للغة APL",
-  "description": "مكتبة modal للغة APL. كلمات عربية للغة APL تلف حزمة modal.",
-  "entry": "modal_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "modal"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "modal"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-modal"
+ "name": "modal",
+ "package": "modal",
+ "version": "1.0.0",
+ "title": "مكتبة modal للغة APL",
+ "description": "مكتبة modal للغة APL. كلمات عربية للغة APL تلف حزمة modal.",
+ "entry": "modal_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "modal"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "modal"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-modal"
 }
